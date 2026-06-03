@@ -1,0 +1,7 @@
+interface:
+  display_name: "Add llms.txt"
+  short_description: "Add LLM-readable website indexes"
+  default_prompt: "Use $add-llms-txt when updating this website."
+
+policy:
+  allow_implicit_invocation: true
